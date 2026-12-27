@@ -74,100 +74,57 @@ These days most of my time goes into **Folia**. Regionized multithreading change
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/esermedias/DM-Temizleyici">DM Temizleyici</a></h3>
+      <p>A Chrome extension for the Turkish Instagram inbox. Protect chats by display name, review a selection or work through the inbox automatically. A local browser simulation tests the cleanup flow with sample conversations.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/badge/Manifest_V3-4285f4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Manifest V3">
+        <img src="https://img.shields.io/badge/Shadow_DOM-444c56?style=flat-square" alt="Shadow DOM">
+      </p>
+    </td>
+  </tr>
 </table>
 
 ## Stack
 
-<table>
-  <tr>
-    <td><b>Server platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Folia-238636?style=flat-square" alt="Folia">
-      <img src="https://img.shields.io/badge/CanvasMC-2ea043?style=flat-square" alt="CanvasMC">
-      <img src="https://img.shields.io/badge/Paper-1f6feb?style=flat-square" alt="Paper">
-      <img src="https://img.shields.io/badge/Purpur-8957e5?style=flat-square" alt="Purpur">
-      <img src="https://img.shields.io/badge/Spigot-ed8106?style=flat-square" alt="Spigot">
-      <img src="https://img.shields.io/badge/Velocity-1f6feb?style=flat-square" alt="Velocity">
-      <img src="https://img.shields.io/badge/BungeeCord-444c56?style=flat-square" alt="BungeeCord">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Server internals</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/NMS_(Mojang_mappings)-444c56?style=flat-square" alt="NMS (Mojang mappings)">
-      <img src="https://img.shields.io/badge/Netty-444c56?style=flat-square" alt="Netty">
-      <img src="https://img.shields.io/badge/paperweight-444c56?style=flat-square" alt="paperweight">
-      <img src="https://img.shields.io/badge/Folia_schedulers-238636?style=flat-square" alt="Folia schedulers">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Client modding</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Fabric-dbd0b4?style=flat-square" alt="Fabric">
-      <img src="https://img.shields.io/badge/Mixin-444c56?style=flat-square" alt="Mixin">
-      <img src="https://img.shields.io/badge/Anubis_addons-c9a227?style=flat-square" alt="Anubis addons">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-f89820?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-      <img src="https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-      <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-      <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Minecraft APIs</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Adventure-444c56?style=flat-square" alt="Adventure">
-      <img src="https://img.shields.io/badge/MiniMessage-444c56?style=flat-square" alt="MiniMessage">
-      <img src="https://img.shields.io/badge/PlaceholderAPI-444c56?style=flat-square" alt="PlaceholderAPI">
-      <img src="https://img.shields.io/badge/PacketEvents-444c56?style=flat-square" alt="PacketEvents">
-      <img src="https://img.shields.io/badge/LuckPerms_API-444c56?style=flat-square" alt="LuckPerms API">
-      <img src="https://img.shields.io/badge/Vault_API-444c56?style=flat-square" alt="Vault API">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Bots &amp; services</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-5fa04e?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-      <img src="https://img.shields.io/badge/discord.js-5865f2?style=flat-square&logo=discorddotjs&logoColor=white" alt="discord.js">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-      <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB">
-      <img src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-      <img src="https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-      <img src="https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Infrastructure</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
-      <img src="https://img.shields.io/badge/Cloudflare-f38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
-      <img src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Build &amp; tooling</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Gradle-02303a?style=flat-square&logo=gradle&logoColor=white" alt="Gradle">
-      <img src="https://img.shields.io/badge/Maven-c71a36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven">
-      <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-      <img src="https://img.shields.io/badge/JUnit_5-25a162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5">
-      <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
-    </td>
-  </tr>
-</table>
+### Languages & web
+
+<p>
+  <img src="https://img.shields.io/badge/Java-f89820?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/SVG-ffb13b?style=flat-square&logo=svg&logoColor=black" alt="SVG">
+</p>
+
+Most of my public code is Java. I also use Kotlin DSL for Gradle builds and JavaScript, HTML and CSS for browser tools.
+
+### What I build
+
+| Area | Work | Examples |
+| --- | --- | --- |
+| **Server internals** | Filter outgoing packets and schedule work across Folia regions with NMS, Mojang mappings, Netty and paperweight. | [OGGuard](https://github.com/esermedias/OGGuard) |
+| **Gameplay plugins** | Build achievement notifications, inventory interactions and configurable messages with the Paper API, Adventure and MiniMessage. | [CoreviaAchievement](https://github.com/esermedias/CoreviaAchievement) · [CoShulker](https://github.com/esermedias/CoShulker) |
+| **Client modding** | Build Anubis modules, visual overlays and settings profiles with Fabric, Mixin and MixinExtras. | [esuh Addon](https://github.com/esermedias/esuh-addon) |
+| **Chrome extensions** | Build Manifest V3 content scripts, isolate panel styles with Shadow DOM and test interactions in headless Chrome. | [DM Temizleyici](https://github.com/esermedias/DM-Temizleyici) |
+
+### Platforms & tooling
+
+| Area | Technologies |
+| --- | --- |
+| **Minecraft servers** | Folia · CanvasMC · Paper · Purpur · Spigot |
+| **Proxies** | Velocity · BungeeCord |
+| **Integrations** | PlaceholderAPI · PacketEvents · LuckPerms API · Vault API |
+| **Bots & services** | Node.js · discord.js |
+| **Databases & caching** | MySQL · MariaDB · PostgreSQL · SQLite · MongoDB · Redis |
+| **Infrastructure** | Linux · Docker · Nginx · Cloudflare |
+| **Build & development** | Gradle (Groovy & Kotlin DSL) · Maven · Git · IntelliJ IDEA |
+| **Testing & releases** | JUnit 5 · Headless Chrome · GitHub Actions |
 
 ## GitHub activity
 
