@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="23" role="img" aria-label="Netty">
+  <title>Netty</title>
+  <rect width="100%" height="23" rx="4" fill="#ad2c47"/>
+  <g transform="translate(6 4.5) scale(.58333)" fill="#fff"><path d="M9 2H15V8H9ZM2 16H8V22H2ZM16 16H22V22H16ZM12 8V12H5V16M12 12H19V16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="25" y="15.7" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11.5" font-weight="600" textLength="29" lengthAdjust="spacingAndGlyphs">Netty</text>
+</svg>

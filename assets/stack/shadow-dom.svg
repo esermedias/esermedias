@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="23" role="img" aria-label="Shadow DOM">
+  <title>Shadow DOM</title>
+  <rect width="100%" height="23" rx="4" fill="#006e76"/>
+  <g transform="translate(6 4.5) scale(.58333)" fill="#fff"><path d="M12 2L22 7V17L12 22L2 17V7ZM12 2V22M12 7L18 10M12 12L18 15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="25" y="15.7" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11.5" font-weight="600" textLength="75" lengthAdjust="spacingAndGlyphs">Shadow DOM</text>
+</svg>

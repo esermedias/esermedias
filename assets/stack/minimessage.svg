@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="23" role="img" aria-label="MiniMessage">
+  <title>MiniMessage</title>
+  <rect width="100%" height="23" rx="4" fill="#8035b2"/>
+  <g transform="translate(6 4.5) scale(.58333)" fill="#fff"><path d="M3 3H21V17H11L5 21V17H3ZM7 8H17M7 12H13" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="25" y="15.7" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11.5" font-weight="600" textLength="74" lengthAdjust="spacingAndGlyphs">MiniMessage</text>
+</svg>

@@ -89,20 +89,127 @@ These days most of my time goes into **Folia**. Regionized multithreading change
 
 ## Stack
 
-### Languages & web
-
-<p>
-  <img src="https://img.shields.io/badge/Java-f89820?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/SVG-ffb13b?style=flat-square&logo=svg&logoColor=black" alt="SVG">
-</p>
-
-Most of my public code is Java. I also use Kotlin DSL for Gradle builds and JavaScript, HTML and CSS for browser tools.
+<!-- Brand icons from Simple Icons v14.15.0 (CC0), plus custom category symbols. -->
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="assets/stack/java.svg" alt="Java">
+      <img src="assets/stack/kotlin.svg" alt="Kotlin">
+      <img src="assets/stack/typescript.svg" alt="TypeScript">
+      <img src="assets/stack/javascript.svg" alt="JavaScript">
+      <img src="assets/stack/python.svg" alt="Python">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web &amp; graphics</b></td>
+    <td>
+      <img src="assets/stack/html5.svg" alt="HTML5">
+      <img src="assets/stack/css.svg" alt="CSS">
+      <img src="assets/stack/svg.svg" alt="SVG">
+      <img src="assets/stack/manifest-v3.svg" alt="Manifest V3">
+      <img src="assets/stack/shadow-dom.svg" alt="Shadow DOM">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Server platforms</b></td>
+    <td>
+      <img src="assets/stack/folia.svg" alt="Folia">
+      <img src="assets/stack/canvasmc.svg" alt="CanvasMC">
+      <img src="assets/stack/paper.svg" alt="Paper">
+      <img src="assets/stack/purpur.svg" alt="Purpur">
+      <img src="assets/stack/spigot.svg" alt="Spigot">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Proxies</b></td>
+    <td>
+      <img src="assets/stack/velocity.svg" alt="Velocity">
+      <img src="assets/stack/bungeecord.svg" alt="BungeeCord">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Server internals</b></td>
+    <td>
+      <img src="assets/stack/nms-mojang-mappings.svg" alt="NMS (Mojang mappings)">
+      <img src="assets/stack/netty.svg" alt="Netty">
+      <img src="assets/stack/paperweight.svg" alt="paperweight">
+      <img src="assets/stack/folia-schedulers.svg" alt="Folia schedulers">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Client modding</b></td>
+    <td>
+      <img src="assets/stack/fabric.svg" alt="Fabric">
+      <img src="assets/stack/mixin.svg" alt="Mixin">
+      <img src="assets/stack/mixinextras.svg" alt="MixinExtras">
+      <img src="assets/stack/anubis-addons.svg" alt="Anubis addons">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Minecraft APIs</b></td>
+    <td>
+      <img src="assets/stack/paper-api.svg" alt="Paper API">
+      <img src="assets/stack/adventure.svg" alt="Adventure">
+      <img src="assets/stack/minimessage.svg" alt="MiniMessage">
+      <img src="assets/stack/placeholderapi.svg" alt="PlaceholderAPI">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Integrations</b></td>
+    <td>
+      <img src="assets/stack/packetevents.svg" alt="PacketEvents">
+      <img src="assets/stack/luckperms-api.svg" alt="LuckPerms API">
+      <img src="assets/stack/vault-api.svg" alt="Vault API">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Bots &amp; services</b></td>
+    <td>
+      <img src="assets/stack/node-js.svg" alt="Node.js">
+      <img src="assets/stack/discord-js.svg" alt="discord.js">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases &amp; caching</b></td>
+    <td>
+      <img src="assets/stack/mysql.svg" alt="MySQL">
+      <img src="assets/stack/mariadb.svg" alt="MariaDB">
+      <img src="assets/stack/postgresql.svg" alt="PostgreSQL">
+      <img src="assets/stack/sqlite.svg" alt="SQLite">
+      <img src="assets/stack/mongodb.svg" alt="MongoDB">
+      <img src="assets/stack/redis.svg" alt="Redis">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td>
+      <img src="assets/stack/linux.svg" alt="Linux">
+      <img src="assets/stack/docker.svg" alt="Docker">
+      <img src="assets/stack/nginx.svg" alt="Nginx">
+      <img src="assets/stack/cloudflare.svg" alt="Cloudflare">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Build &amp; tooling</b></td>
+    <td>
+      <img src="assets/stack/gradle.svg" alt="Gradle">
+      <img src="assets/stack/groovy.svg" alt="Groovy">
+      <img src="assets/stack/kotlin-dsl.svg" alt="Kotlin DSL">
+      <img src="assets/stack/maven.svg" alt="Maven">
+      <img src="assets/stack/git.svg" alt="Git">
+      <img src="assets/stack/intellij-idea.svg" alt="IntelliJ IDEA">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Testing &amp; releases</b></td>
+    <td>
+      <img src="assets/stack/junit-5.svg" alt="JUnit 5">
+      <img src="assets/stack/headless-chrome.svg" alt="Headless Chrome">
+      <img src="assets/stack/github-actions.svg" alt="GitHub Actions">
+    </td>
+  </tr>
+</table>
 
 ### What I build
 
@@ -112,19 +219,6 @@ Most of my public code is Java. I also use Kotlin DSL for Gradle builds and Java
 | **Gameplay plugins** | Build achievement notifications, inventory interactions and configurable messages with the Paper API, Adventure and MiniMessage. | [CoreviaAchievement](https://github.com/esermedias/CoreviaAchievement) · [CoShulker](https://github.com/esermedias/CoShulker) |
 | **Client modding** | Build Anubis modules, visual overlays and settings profiles with Fabric, Mixin and MixinExtras. | [esuh Addon](https://github.com/esermedias/esuh-addon) |
 | **Chrome extensions** | Build Manifest V3 content scripts, isolate panel styles with Shadow DOM and test interactions in headless Chrome. | [DM Temizleyici](https://github.com/esermedias/DM-Temizleyici) |
-
-### Platforms & tooling
-
-| Area | Technologies |
-| --- | --- |
-| **Minecraft servers** | Folia · CanvasMC · Paper · Purpur · Spigot |
-| **Proxies** | Velocity · BungeeCord |
-| **Integrations** | PlaceholderAPI · PacketEvents · LuckPerms API · Vault API |
-| **Bots & services** | Node.js · discord.js |
-| **Databases & caching** | MySQL · MariaDB · PostgreSQL · SQLite · MongoDB · Redis |
-| **Infrastructure** | Linux · Docker · Nginx · Cloudflare |
-| **Build & development** | Gradle (Groovy & Kotlin DSL) · Maven · Git · IntelliJ IDEA |
-| **Testing & releases** | JUnit 5 · Headless Chrome · GitHub Actions |
 
 ## GitHub activity
 

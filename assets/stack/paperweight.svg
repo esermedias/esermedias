@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="23" role="img" aria-label="paperweight">
+  <title>paperweight</title>
+  <rect width="100%" height="23" rx="4" fill="#295da6"/>
+  <g transform="translate(6 4.5) scale(.58333)" fill="#fff"><path d="M2 7L12 2L22 7L12 12ZM2 12L12 17L22 12M2 17L12 22L22 17" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="25" y="15.7" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11.5" font-weight="600" textLength="71" lengthAdjust="spacingAndGlyphs">paperweight</text>
+</svg>
