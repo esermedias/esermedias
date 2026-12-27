@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" font-family="system-ui,sans-serif" font-size="14" fill="#cad5e2">
+<rect width="900" height="230" rx="16" fill="#0d1117"/>
+<text x="30" y="35" font-size="18" font-weight="600">Weekly contributions · week ending</text>
+<text x="860" y="35" text-anchor="end">72 contributions · 13 weeks</text>
+<path d="M44 64H854 M44 186H854" stroke="#364355"/>
+<text x="32" y="69" text-anchor="end">49</text><text x="32" y="190" text-anchor="end">0</text>
+<polygon points="44,186 44,186 111.5,186 179,186 246.5,186 314,186 381.5,186 449,186 516.5,64 584,129 651.5,186 719,186 786.5,186 854,186 854,186" fill="#1f6feb" opacity=".25"/>
+<polyline points="44,186 111.5,186 179,186 246.5,186 314,186 381.5,186 449,186 516.5,64 584,129 651.5,186 719,186 786.5,186 854,186" fill="none" stroke="#58a6ff" stroke-width="3"/>
+<circle cx="44" cy="186" r="4" fill="#45d188"><title>2026-10-04: 0</title></circle><text x="44" y="212" text-anchor="middle">10-04</text>
+<circle cx="111.5" cy="186" r="4" fill="#45d188"><title>2026-10-11: 0</title></circle>
+<circle cx="179" cy="186" r="4" fill="#45d188"><title>2026-10-18: 0</title></circle><text x="179" y="212" text-anchor="middle">10-18</text>
+<circle cx="246.5" cy="186" r="4" fill="#45d188"><title>2026-10-25: 0</title></circle>
+<circle cx="314" cy="186" r="4" fill="#45d188"><title>2026-11-01: 0</title></circle><text x="314" y="212" text-anchor="middle">11-01</text>
+<circle cx="381.5" cy="186" r="4" fill="#45d188"><title>2026-11-08: 0</title></circle>
+<circle cx="449" cy="186" r="4" fill="#45d188"><title>2026-11-15: 0</title></circle><text x="449" y="212" text-anchor="middle">11-15</text>
+<circle cx="516.5" cy="64" r="4" fill="#45d188"><title>2026-11-22: 49</title></circle>
+<circle cx="584" cy="129" r="4" fill="#45d188"><title>2026-11-29: 23</title></circle><text x="584" y="212" text-anchor="middle">11-29</text>
+<circle cx="651.5" cy="186" r="4" fill="#45d188"><title>2026-12-06: 0</title></circle>
+<circle cx="719" cy="186" r="4" fill="#45d188"><title>2026-12-13: 0</title></circle><text x="719" y="212" text-anchor="middle">12-13</text>
+<circle cx="786.5" cy="186" r="4" fill="#45d188"><title>2026-12-20: 0</title></circle>
+<circle cx="854" cy="186" r="4" fill="#45d188"><title>2026-12-27: 0</title></circle><text x="854" y="212" text-anchor="middle">12-27</text>
+</svg>

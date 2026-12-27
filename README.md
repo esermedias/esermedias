@@ -183,10 +183,7 @@ These days most of my time goes into **Folia**. Regionized multithreading change
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=esermedias&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3fb950&area=true&area_color=1f6feb&hide_border=true">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=esermedias&bg_color=ffffff&color=1f2328&line=0969da&point=1a7f37&area=true&area_color=54aeff&hide_border=true" alt="Contribution activity graph">
-  </picture>
+  <img width="98%" src="assets/activity.svg" alt="Contribution activity graph">
 </p>
 
 ## Working together
